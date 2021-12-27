@@ -22,6 +22,11 @@ $ /usr/bin/date +"%Y-%m-%d %H:%M:%S GMT%z (%Z)"
 $ /usr/bin/date +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
 27-Dec-2021 (Mon) 22:29:07 GMT+0900 (KST)
 ```  
+Linux and Solaris
+```
+$# /usr/bin/date -d @1548883934 +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
+31-Jan-2019 (Thu) 06:32:14 GMT+0900 (KST)
+```
 
 The others: IBM AIX 5L 5.2 POWER, HP-UX 11.11 9000/800  
 ```

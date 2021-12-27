@@ -24,7 +24,7 @@ $ /usr/bin/date +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
 ```  
 Linux and Solaris
 ```
-$# /usr/bin/date -d @1548883934 +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
+$ /usr/bin/date -d @1548883934 +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
 31-Jan-2019 (Thu) 06:32:14 GMT+0900 (KST)
 ```
 

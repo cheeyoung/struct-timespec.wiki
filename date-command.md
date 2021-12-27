@@ -10,6 +10,17 @@ $ /usr/bin/date +%s
 1629438250
 ```
 
-man pages  
+## Format strings
+Format (Linux)  
+Field Descriptors (AIX)  
+Conversion Specifiers (Solaris)  
+
+Linux, HP-UX B.11.31, and SunOS 5.10  
+`$ /usr/bin/date +"%Y-%m-%d %R GMT%z (%Z)"`  
+
+The others: IBM AIX 5L 5.2 POWER, HP-UX 11.11 9000/800  
+`$ /usr/bin/date +"%Y-%m-%d %R %Z"`  
+
+### man pages  
 [date(1)](https://www.mankier.com/1/date) in Linux  
 [date(1g)](https://docs.oracle.com/cd/E88353_01/html/E37839/date-1g.html), [date(1)](https://docs.oracle.com/cd/E88353_01/html/E37839/date-1.html) and [strftime(3C)](https://docs.oracle.com/cd/E88353_01/html/E37843/strftime-3c.html) in Solaris 11.4  

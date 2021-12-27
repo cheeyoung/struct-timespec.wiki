@@ -28,7 +28,7 @@ $# /usr/bin/date -d @1548883934 +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
 31-Jan-2019 (Thu) 06:32:14 GMT+0900 (KST)
 ```
 
-The others: IBM AIX 5L 5.2 POWER, HP-UX 11.11 9000/800  
+The others: AIX, HP-UX 11.11 9000/800  
 ```
 $ /usr/bin/date +"%Y-%m-%d %H:%M:%S %Z"
 2021-12-27 22:25:38 KST

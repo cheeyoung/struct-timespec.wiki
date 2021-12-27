@@ -15,14 +15,18 @@ Format (Linux), Field Descriptors (AIX), Conversion Specifiers (Solaris)
 
 Linux, HP-UX B.11.31, and SunOS 5.10  
 ```
-$ /usr/bin/date +"%Y-%m-%d %R GMT%z (%Z)"
-2021-12-27 22:15 GMT+0900 (KST)
+$ /usr/bin/date +"%Y-%m-%d %H:%M:%S GMT%z (%Z)"
+2021-12-27 22:21:46 GMT+0900 (KST)
+```
+```
+$ /usr/bin/date +"%d-%b-%Y (%a) %H:%M:%S GMT%z (%Z)"
+27-Dec-2021 (Mon) 22:29:07 GMT+0900 (KST)
 ```  
 
 The others: IBM AIX 5L 5.2 POWER, HP-UX 11.11 9000/800  
 ```
-$ /usr/bin/date +"%Y-%m-%d %R %Z"
-2021-12-27 22:14 KST
+$ /usr/bin/date +"%Y-%m-%d %H:%M:%S %Z"
+2021-12-27 22:25:38 KST
 ```  
 
 ## man pages  

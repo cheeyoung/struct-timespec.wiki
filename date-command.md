@@ -4,7 +4,7 @@ $ /usr/bin/date +%s
 1629438250
 ```
 
-Linux (RHEL 7)
+Linux (RHEL 7)  
 [date(1)](https://www.mankier.com/1/date)  
 
 Solaris 11.4  

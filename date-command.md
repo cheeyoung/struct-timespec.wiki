@@ -14,6 +14,7 @@ $ /usr/bin/date +%s
 Format (Linux)  
 Field Descriptors (AIX)  
 Conversion Specifiers (Solaris)  
+  
 
 Linux, HP-UX B.11.31, and SunOS 5.10  
 `$ /usr/bin/date +"%Y-%m-%d %R GMT%z (%Z)"`  

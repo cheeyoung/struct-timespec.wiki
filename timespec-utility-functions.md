@@ -1,2 +1,2 @@
-timespec utility functions in Solaris
+timespec utility functions in Solaris  
 `#include <sys/timespec_util.h>`

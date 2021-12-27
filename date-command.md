@@ -14,10 +14,16 @@ $ /usr/bin/date +%s
 Format (Linux), Field Descriptors (AIX), Conversion Specifiers (Solaris)  
 
 Linux, HP-UX B.11.31, and SunOS 5.10  
-`$ /usr/bin/date +"%Y-%m-%d %R GMT%z (%Z)"`  
+```
+$ /usr/bin/date +"%Y-%m-%d %R GMT%z (%Z)"
+2021-12-27 22:15 GMT+0900 (KST)
+```  
 
 The others: IBM AIX 5L 5.2 POWER, HP-UX 11.11 9000/800  
-`$ /usr/bin/date +"%Y-%m-%d %R %Z"`  
+```
+$ /usr/bin/date +"%Y-%m-%d %R %Z"
+2021-12-27 22:14 KST
+```  
 
 ### man pages  
 [date(1)](https://www.mankier.com/1/date) in Linux  
